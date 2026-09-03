@@ -1,0 +1,2 @@
+This is my tech journal for the Champlain College course SEC-250. Here 
+you will find my notes from lectures from Professor Ginter, online resources I need, and reflection from labs, and other Champlain College materials.
